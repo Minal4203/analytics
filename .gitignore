@@ -1,0 +1,22 @@
+# Node
+node_modules/
+.next/
+dist/
+.turbo/
+.vercel/
+
+# Python
+__pycache__/
+.venv/
+
+# Env
+.env
+.env.local
+.env.production
+
+# Prisma
+apps/api/prisma/migrations/
+
+# Data
+data/*.json
+!data/Analytics_Test_Data.json.example
